@@ -1,0 +1,6 @@
+"""Noisy experiment: alpha=0.10,0.25,0.50; one fixed noise draw per clean cloud."""
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from common.pipeline import main
+if __name__=='__main__':main('noise')
